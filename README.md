@@ -153,7 +153,7 @@ Ve gerçek dünya internet açıklığı (honeypot'a router port yönlendirmesi)
 
 <div align="center">
 
-**Kaan Budak tarafından geliştirildi** · sızma testi uzmanı / güvenlik mühendisi adayı
+**Mahir Kay tarafından geliştirildi** · sızma testi uzmanı / güvenlik mühendisi adayı
 ⭐ Faydalı bulduysan repo'ya yıldız bırak
 
 </div>
